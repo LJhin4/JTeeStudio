@@ -1,0 +1,6 @@
+@TeeStudioAPI_HostAddress = http://localhost:5067
+
+GET {{TeeStudioAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

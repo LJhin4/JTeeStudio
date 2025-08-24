@@ -1,0 +1,12 @@
+.vs/
+TeeStudioAPI.Database/bin/
+TeeStudioAPI.Database/Context/EComDbContext2.cs
+TeeStudioAPI.Database/obj/
+TeeStudioAPI.Service/bin/
+TeeStudioAPI.Service/obj/
+TeeStudioAPI.Shared/bin/
+TeeStudioAPI.Shared/obj/
+TeeStudioAPI/bin/
+TeeStudioAPI/obj/
+TeeStudioAPI/Properties/PublishProfiles/
+TeeStudioAPI/wwwroot/Images/
