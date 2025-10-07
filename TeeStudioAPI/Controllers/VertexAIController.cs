@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using TeeStudioAPI.Database.Models;
+using TeeStudioAPI.Database.Object;
 using TeeStudioAPI.Service;
 using TeeStudioAPI.Service.Implement;
 using TeeStudioAPI.Service.Implement;

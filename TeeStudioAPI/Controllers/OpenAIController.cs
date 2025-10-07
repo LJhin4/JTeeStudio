@@ -3,6 +3,7 @@ using TeeStudioAPI.Service;
 using TeeStudioAPI.Service.Implement;
 using TeeStudioAPI.Service.Interface;
 using TeeStudioAPI.Database.Models;
+using TeeStudioAPI.Database.Object;
 
 namespace TeeStudioAPI.Controllers
 {
@@ -36,7 +37,7 @@ namespace TeeStudioAPI.Controllers
                     if(CurrentUserId == null)
                     {
                         return BadRequest("Current user is not authenticated.");
-                    }    
+                    }
                     var urlImage = $"{Request.Scheme}://{Request.Host}{result.Data}";
                     Image image = new Image
                     {

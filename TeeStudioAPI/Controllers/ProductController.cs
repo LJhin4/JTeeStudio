@@ -125,7 +125,7 @@ namespace TeeStudioAPI.Controllers
         }
 
         [HttpPost("save-product-variant")]
-        public async Task<IActionResult> SaveProductVariant([FromBody] ProductVariantDto dto)
+        public async Task<IActionResult> SaveProductVariant([FromForm] ProductVariantDto dto)
         {
             try
             {

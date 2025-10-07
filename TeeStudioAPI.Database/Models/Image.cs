@@ -23,14 +23,15 @@ public partial class Image
 
     public DateTime CreatedOn { get; set; }
 
+    public int? CreatedBy { get; set; }
+
+    public string? CreatedName { get; set; }
+
     public DateTime ModifiedOn { get; set; }
 
-    public byte RecordStatus { get; set; }
-}
+    public int? ModifiedBy { get; set; }
 
-public enum SourceTypeEnum : int
-{
-    OpenAI = 1,
-    StabilityAI = 2,
-    VertexAI = 3,
+    public string? ModifiedName { get; set; }
+
+    public byte RecordStatus { get; set; }
 }

@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using TeeStudioAPI.Database.Models;
+﻿using TeeStudioAPI.Database.Object;
 
 namespace TeeStudioAPI.Database.DTOs
 {
